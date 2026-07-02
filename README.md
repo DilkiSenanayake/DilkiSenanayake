@@ -1,114 +1,110 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/DilkiSenanayake/DilkiSenanayake/main/banner1.png" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Hi%20There,%20I'm%20Dilki%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Undergrad%20@%20SLIIT%20•%20Web%20Dev%20•%20Cybersecurity%20•%20AI%2FML&descAlignY=58&descSize=16" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&size=30&pause=1000&color=F77C2D&width=435&separator=%3C&lines=Hi%2C+I'm+Dilki+%F0%9F%91%8B%3Cconsole.log(%22Hello+World!%22);%3CTurning+coffee+into+code+%E2%98%95%3C404%3A+Sleep+not+found+%F0%9F%98%B4%3CDilki.exe+is+running...%3CMostly+harmless.+Occasionally+clever.)](https://git.io/typing-svg)
+<br/>
+
+<a href="https://www.linkedin.com/in/dilki-senanayake-5560a7368"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:d.senanayake14@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.hackerrank.com/profile/d_senanayake14"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
+<a href="https://buymeacoffee.com/dsenanayakn"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"/></a>
 
 </div>
 
----
+<br/>
 
 ## 🌀 About Me
 
-<img src="https://img.shields.io/badge/Profile%20Views-000000?style=flat&logo=googlechrome&logoColor=white"/> <img src="https://komarev.com/ghpvc/?username=DilkiSenanayake&color=f75c7e&style=flat&label=" alt="views"/>
-
-- 🌟 Began my journey with web development building real projects, not just tutorials
-- 💻 I work across **frontend and backend**, with a growing interest in clean UI/UX
-- 🎓 Currently sharpening my skills in modern JavaScript & Python frameworks
-- 🛠️ Comfortable across the full stack — from React on the frontend to Go/Python on the backend
-- 💬 Ask me about React, Node.js, Python, or REST APIs
-- ⚡ Interested in: Web Performance, Open Source, Developer Tools
-- ✨ I like clean code and even cleaner UI
-
-<p>
-☀️ Follow me on:
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-</p>
-
----
-
-## 🧩 Languages & Tools I Have Placed My Hands On
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,py,go,git,github,vscode,figma,docker,mysql,postgres,tailwind&theme=dark" />
-
-</div>
-
----
-
-## ⚡ GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DilkiSenanayake&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilkiSenanayake&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DilkiSenanayake&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-</div>
-
----
-
-<table align="center">
+<table>
 <tr>
-<td valign="top" width="50%">
+<td>
 
-### ⭐ Top Contributed Repo
-
-| Repository | Role |
-|---|---|
-| 🔧 Your-Project-1 | ⭐ |
-| 🔧 Your-Project-2 | 🅱 |
-| 🔧 Your-Project-3 | 🅱 |
-
-</td>
-<td valign="top" width="50%">
-
-### 🍀 Random Dev Quote
-
-> "Code is like humor.
-> When you have to explain it, it's bad."
->
-> — Cory House
+🎓 &nbsp;IT Undergraduate at **SLIIT**  
+🌱 &nbsp;Exploring **Web Development, Cybersecurity & AI/ML**  
+🌟 &nbsp;Began my journey building real projects, not just tutorials  
+💻 &nbsp;I work across frontend and backend, with a growing interest in clean UI/UX  
+🎯 &nbsp;Currently sharpening my skills in modern JavaScript & Python frameworks  
+🛠️ &nbsp;Comfortable across the full stack — React on the frontend, Go/Python on the backend  
+💬 &nbsp;Ask me about **React, Node.js, Python, or REST APIs**  
+⚡ &nbsp;Interested in: **Web Performance · Open Source · Developer Tools**  
+✨ &nbsp;I like clean code and even cleaner UI
 
 </td>
 </tr>
 </table>
 
----
+<br/>
+
+## 🧩 Languages & Tools
 
 <div align="center">
 
-## 💰 Support Me
+<img src="https://skillicons.dev/icons?i=js,ts,py,react,nodejs,html,css,tailwind,go,git,github,docker,mysql,figma,vscode&perline=8" />
 
-<a href="#"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/></a>
+</div>
 
-<br/><br/>
+<br/>
 
-<img src="https://raw.githubusercontent.com/DilkiSenanayake/DilkiSenanayake/main/a3.jpg" width="100%"/>
+## ⚡ GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=DilkiSenanayake&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=DilkiSenanayake&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilkiSenanayake&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+
+</div>
+
+<br/>
+
+## 📈 Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DilkiSenanayake&theme=tokyo-night&hide_border=true" width="100%"/>
+
+</div>
+
+<br/>
+
+## 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=DilkiSenanayake&theme=tokyonight&no-frame=true&row=1&column=7" />
+
+</div>
+
+<br/>
+
+## ⭐ Featured Repos
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=DilkiSenanayake&repo=public-apis&theme=tokyonight&hide_border=true" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=DilkiSenanayake&repo=Online-Food-Delivery-Management-System&theme=tokyonight&hide_border=true" height="150"/>
+
+</div>
+
+> Swap the `repo=` values above for any two repos you're proudest of once you have some original (non-forked) ones pinned.
+
+<br/>
+
+## 🍀 Random Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer"/>
+
+**Made with 🖤 by Dilki Senanayake**
 
 </div>
