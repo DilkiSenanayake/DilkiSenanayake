@@ -72,7 +72,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=DilkiSenanayake&theme=tokyonight&no-frame=true&row=1&column=7" />
+<img src="https://github-profile-trophy-winning.vercel.app/?username=DilkiSenanayake&theme=tokyonight&no-frame=true&row=1&column=7" />
 
 </div>
 
@@ -82,8 +82,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=DilkiSenanayake&repo=public-apis&theme=tokyonight&hide_border=true" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=DilkiSenanayake&repo=Online-Food-Delivery-Management-System&theme=tokyonight&hide_border=true" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=DilkiSenanayake&repo=public-apis&theme=tokyonight&hide_border=true&cache_seconds=1800" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=DilkiSenanayake&repo=Online-Food-Delivery-Management-System&theme=tokyonight&hide_border=true&cache_seconds=1800" height="150"/>
 
 </div>
 
