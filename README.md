@@ -17,7 +17,6 @@
 🎓 &nbsp;Second-year IT undergraduate at **SLIIT**, specializing in **Cybersecurity**  
 🛠️ &nbsp;Building hands-on skills in **IT support, Linux, networking and SQL**  
 💻 &nbsp;Also working with **web development** (HTML, CSS, JavaScript, PHP and MySQL basics)  
-🎯 &nbsp;Looking for an **IT Support / Help Desk internship**  
 💬 &nbsp;Ask me about **troubleshooting, Linux basics or SQL**
 
 <br/>
