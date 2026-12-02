@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c4b5fd,50:a78bfa,100:f0abfc&height=220&section=header&text=Hi%20There,%20I'm%20Dilki%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Undergrad%20@%20SLIIT%20•%20IT%20Support%20•%20Cybersecurity&descAlignY=58&descSize=16" width="100%"/>
+<img src="banner.png" width="100%"/>
 
 <br/>
 
