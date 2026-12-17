@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner2.jpg" alt="Dilki Senanayake - Cybersecurity Banner" width="100%" />
+  <img src="./banner1.jpg" alt="Dilki Senanayake - Cybersecurity Banner" width="100%" />
 </p>
 
 <!-- Social & Profile Badges (Dark Cyber Theme) -->
