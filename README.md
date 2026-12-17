@@ -1,94 +1,82 @@
 <p align="center">
-  <img src="./banner1.jpg" alt="Dilki Senanayake - Cybersecurity Banner" width="100%" />
+  <img src="./banner.jpg" alt="Dilki Senanayake - Cybersecurity Banner" width="100%" />
 </p>
 
-<!-- Social & Profile Badges -->
+<!-- Social & Profile Badges (Dark Cyber Theme) -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/dilki-senanayake-5560a7368">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee" />
   </a>
   <a href="mailto:d.senanayake14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff2a85" />
   </a>
-  <a href="https://www.hackerrank.com/profile/d_senanayake14">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" />
+  <a href="https://www.hackerrank.com/profile/YOUR_HACKERRANK_USERNAME">
+    <img src="https://img.shields.io/badge/HackerRank-0d1117?style=for-the-badge&logo=hackerrank&logoColor=00EA64" />
   </a>
-  
+  <!-- TryHackMe account එකක් හැදුවම uncomment කරන්න -->
   <!--
-  <a href="https://tryhackme.com/p/d.senanayake14?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=6ed1967518b7&utm_source=copy&share_date=2026-12-17&sharerId=6947c50952f3c3087d8bd7cf">
-    <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <a href="https://tryhackme.com/p/YOUR_THM_USERNAME">
+    <img src="https://img.shields.io/badge/TryHackMe-0d1117?style=for-the-badge&logo=tryhackme&logoColor=c084fc" />
   </a>
   -->
 </p>
 
----
-
-### `$ cat about_me.yml`
-
-```yaml
-user:
-  name: Dilki Senanayake
-  role: 2nd Year IT Undergraduate (Cybersecurity Specialization)
-  university: SLIIT, Sri Lanka
-  current_focus:
-    - Linux System Administration & Shell Scripting
-    - Computer Networking & Packet Analysis
-    - IT Support, Troubleshooting & Ticketing Workflows
-    - Web Security Fundamentals & SQL
-  interests:
-    - Blue Team / SOC Operations
-    - Vulnerability Assessment & Home Labs
-    - Python Automation for Security
-  ask_me_about: ["Linux Basics", "Troubleshooting", "Networking", "SQL"]
-```
-
----
-
-### 🛡️ Cybersecurity & Tech Arsenal
-
-**Operating Systems & Virtualization**
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
+<!-- Dark Animated Terminal Bar -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=22D3EE&background=0D1117&center=true&vCenter=true&width=780&height=46&lines=root%40sliit%3A~%23+whoami+%E2%86%92+2nd+Yr+Cybersecurity+Undergrad+%40+SLIIT;root%40sliit%3A~%23+cat+focus.txt+%E2%86%92+Linux+%7C+Networking+%7C+Blue+Team+%7C+SQL;root%40sliit%3A~%23+.%2Fstatus.sh+%E2%86%92+Building+Home+Labs+%26+SecOps+Portfolio+%E2%9A%A1" alt="Terminal Status" />
 </p>
 
-**Scripting, Web & Databases**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<br />
+
+<!-- Sleek 2-Column Cyber Dossier -->
+<div align="center">
+
+| ⚡ `OPERATOR PROFILE` | 🛡️ `MISSION & FOCUS` |
+| :--- | :--- |
+| 🎓 **Role:** 2nd Yr IT Undergrad *(Cybersecurity)* @ **SLIIT** | 🐧 **Systems:** Linux Administration & Bash Basics |
+| 📍 **Base:** Colombo, Sri Lanka `(UTC +05:30)` | 🌐 **Network:** Packet Analysis & Core Networking |
+| 🎯 **Track:** Blue Team / SOC & AppSec Foundations | 🧰 **IT Ops:** Troubleshooting, Asset Logs & Ticketing |
+| 💬 **Ping me about:** `Linux` · `Troubleshooting` · `SQL` | 🐍 **Code:** Python Security Scripting & Web/SQL |
+
+</div>
+
+<br />
+
+<h3 align="center">⚡ Cybersecurity & Tech Arsenal</h3>
+
+<!-- Unified Dark Mode Icon Dock -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows,python,bash,mysql,html,css,js,php,git,github,vscode&perline=7&theme=dark" alt="Tech Stack" />
 </p>
 
-**Tools & Workflow**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<!-- Security & Lab Tools (Uniform Dark Obsidian Pills) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/VirtualBox-0d1117?style=for-the-badge&logo=virtualbox&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/Bash_Scripting-0d1117?style=for-the-badge&logo=gnubash&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=22d3ee" />
 </p>
 
----
+<br />
 
-### 🎯 Active Labs & Certifications Roadmap
+<h3 align="center">🎯 Active Labs & Certifications Roadmap</h3>
+
+<div align="center">
 
 | Track / Certification | Focus Area | Status |
-| :--- | :--- | :--- |
-| **Cisco: Introduction to Cybersecurity** | Threat landscape, network & data security | 🔄 In Progress |
-| **Fortinet NSE 1 & NSE 2** | Cyber threat landscape & security solutions | 🔄 In Progress |
-| **Kaggle: Intro to SQL** | Querying & relational database fundamentals | 🔄 In Progress |
-| **VirtualBox Home Lab** | Ubuntu + Windows VM networking & isolation | 🛠️ Building |
-| **IT Support & SecOps Portfolio** | Troubleshooting write-ups, asset register, ticketing | 📂 [View Repo](https://github.com/DilkiSenanayake/it-support-portfolio) |
+| :--- | :--- | :---: |
+| **Cisco: Introduction to Cybersecurity** | Threat landscape, network & data security | ![In Progress](https://img.shields.io/badge/In_Progress-0d1117?style=flat-square&color=c084fc) |
+| **Fortinet NSE 1 & NSE 2** | Cyber threat landscape & security solutions | ![In Progress](https://img.shields.io/badge/In_Progress-0d1117?style=flat-square&color=c084fc) |
+| **Kaggle: Intro to SQL** | Querying & relational database fundamentals | ![In Progress](https://img.shields.io/badge/In_Progress-0d1117?style=flat-square&color=22d3ee) |
+| **VirtualBox Home Lab** | Ubuntu + Windows VM networking & isolation | ![Building](https://img.shields.io/badge/Building_Lab-0d1117?style=flat-square&color=ff2a85) |
+| **IT Support & SecOps Portfolio** | Troubleshooting write-ups, asset register, ticketing | [![Repo](https://img.shields.io/badge/View_Repo-0d1117?style=flat-square&logo=github&logoColor=22d3ee)](https://github.com/DilkiSenanayake/it-support-portfolio) |
 
----
+</div>
 
-### 📊 GitHub Telemetry
+<br />
+
+<h3 align="center">📊 GitHub Telemetry</h3>
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=DilkiSenanayake&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=22d3ee&text_color=e2e8f0" />
